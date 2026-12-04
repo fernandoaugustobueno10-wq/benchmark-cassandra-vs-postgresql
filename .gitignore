@@ -1,0 +1,7 @@
+﻿data/*.csv
+!data/amostra.csv
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
