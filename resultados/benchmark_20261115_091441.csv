@@ -1,0 +1,49 @@
+operacao,sgbd,run,ms,linhas
+Consulta simples (origem+data),postgres,1,12.526,275
+Consulta simples (origem+data),postgres,2,1.206,275
+Consulta simples (origem+data),postgres,3,1.020,275
+Consulta simples (origem+data),postgres,4,0.966,275
+Consulta simples (origem+data),cassandra,1,5.503,275
+Consulta simples (origem+data),cassandra,2,5.658,275
+Consulta simples (origem+data),cassandra,3,4.806,275
+Consulta simples (origem+data),cassandra,4,4.167,275
+Atualização (atraso de 1 voo),postgres,1,10.350,1
+Atualização (atraso de 1 voo),postgres,2,1.898,1
+Atualização (atraso de 1 voo),postgres,3,1.841,1
+Atualização (atraso de 1 voo),postgres,4,1.747,1
+Atualização (atraso de 1 voo),cassandra,1,7.040,1
+Atualização (atraso de 1 voo),cassandra,2,4.794,1
+Atualização (atraso de 1 voo),cassandra,3,9.602,1
+Atualização (atraso de 1 voo),cassandra,4,5.533,1
+"Agregação, 1 tabela (por companhia, jan-mar)",postgres,1,39.776,14
+"Agregação, 1 tabela (por companhia, jan-mar)",postgres,2,20.160,14
+"Agregação, 1 tabela (por companhia, jan-mar)",postgres,3,19.793,14
+"Agregação, 1 tabela (por companhia, jan-mar)",postgres,4,19.318,14
+"Agregação, 1 tabela (por companhia, jan-mar)",cassandra,1,186.590,14
+"Agregação, 1 tabela (por companhia, jan-mar)",cassandra,2,72.395,14
+"Agregação, 1 tabela (por companhia, jan-mar)",cassandra,3,77.942,14
+"Agregação, 1 tabela (por companhia, jan-mar)",cassandra,4,88.477,14
+"Busca de texto, 1 tabela (aeroporto)",postgres,1,13.183,142
+"Busca de texto, 1 tabela (aeroporto)",postgres,2,1.069,142
+"Busca de texto, 1 tabela (aeroporto)",postgres,3,0.910,142
+"Busca de texto, 1 tabela (aeroporto)",postgres,4,0.900,142
+"Busca de texto, 1 tabela (aeroporto)",cassandra,1,7.507,142
+"Busca de texto, 1 tabela (aeroporto)",cassandra,2,6.350,142
+"Busca de texto, 1 tabela (aeroporto)",cassandra,3,6.143,142
+"Busca de texto, 1 tabela (aeroporto)",cassandra,4,5.759,142
+"Busca de texto, 2 tabelas (voos de Chicago)",postgres,1,8.930,877
+"Busca de texto, 2 tabelas (voos de Chicago)",postgres,2,2.665,877
+"Busca de texto, 2 tabelas (voos de Chicago)",postgres,3,2.526,877
+"Busca de texto, 2 tabelas (voos de Chicago)",postgres,4,2.556,877
+"Busca de texto, 2 tabelas (voos de Chicago)",cassandra,1,18.460,877
+"Busca de texto, 2 tabelas (voos de Chicago)",cassandra,2,17.953,877
+"Busca de texto, 2 tabelas (voos de Chicago)",cassandra,3,16.972,877
+"Busca de texto, 2 tabelas (voos de Chicago)",cassandra,4,17.293,877
+"Agregação, 2 tabelas (por estado, jan)",postgres,1,33.960,54
+"Agregação, 2 tabelas (por estado, jan)",postgres,2,33.412,54
+"Agregação, 2 tabelas (por estado, jan)",postgres,3,33.469,54
+"Agregação, 2 tabelas (por estado, jan)",postgres,4,33.702,54
+"Agregação, 2 tabelas (por estado, jan)",cassandra,1,61.414,54
+"Agregação, 2 tabelas (por estado, jan)",cassandra,2,51.630,54
+"Agregação, 2 tabelas (por estado, jan)",cassandra,3,57.688,54
+"Agregação, 2 tabelas (por estado, jan)",cassandra,4,48.619,54

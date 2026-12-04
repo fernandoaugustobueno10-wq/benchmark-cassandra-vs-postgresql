@@ -1,0 +1,7 @@
+consulta,sgbd,clientes,rep,req_s,media_ms,p50_ms,p95_ms,p99_ms,erros,requisicoes,tipos_erro
+Q1,postgres,1,1,68.4,14.614,10.690,41.181,55.756,0,342,
+Q1,cassandra,1,1,69.2,14.335,6.089,53.205,110.240,0,346,
+Q1,postgres,16,1,129.6,73.129,37.342,244.998,428.420,0,648,
+Q1,cassandra,16,1,551.4,29.032,24.327,59.998,118.644,0,2757,
+Q1,postgres,64,1,1820.8,33.766,13.811,138.860,326.447,0,9104,
+Q1,cassandra,64,1,153.0,160.970,140.867,303.157,320.472,4786,765,"4724x NoHostAvailable: ('Unable to complete the operation against any hosts', {}) | 62x NoHostAvailable: ('Unable to complete the operation against any hosts', {<Host: 127.0.0"

@@ -1,0 +1,3 @@
+consulta,sgbd,clientes,rep,req_s,media_ms,p50_ms,p95_ms,p99_ms,erros,requisicoes,tipos_erro
+Q1,cassandra,32,1,1139.7,28.074,25.677,48.447,66.354,0,11397,
+Q1,cassandra,64,1,927.4,69.822,66.324,105.782,187.696,0,9274,

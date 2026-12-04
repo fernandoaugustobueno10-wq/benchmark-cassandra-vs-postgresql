@@ -1,0 +1,75 @@
+# Etapa B: Cassandra com 1 e depois 3 nos (use com: docker compose -p ds340cluster -f docker-compose.cluster.yml ...)
+# O cliente roda dentro da rede do Docker (servico "bench"), porque o driver precisa alcancar todos os nos.
+services:
+  cassandra1:
+    image: cassandra:4.1
+    container_name: ds340_cass1
+    cpus: 2
+    mem_limit: 3g
+    environment:
+      - CASSANDRA_CLUSTER_NAME=ds340
+      - CASSANDRA_SEEDS=cassandra1
+      - MAX_HEAP_SIZE=1G
+      - HEAP_NEWSIZE=256M
+    volumes:
+      - cass1_data:/var/lib/cassandra
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh -e 'describe keyspaces' || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 30
+
+  cassandra2:
+    image: cassandra:4.1
+    container_name: ds340_cass2
+    cpus: 2
+    mem_limit: 3g
+    environment:
+      - CASSANDRA_CLUSTER_NAME=ds340
+      - CASSANDRA_SEEDS=cassandra1
+      - MAX_HEAP_SIZE=1G
+      - HEAP_NEWSIZE=256M
+    volumes:
+      - cass2_data:/var/lib/cassandra
+    depends_on:
+      cassandra1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh -e 'describe keyspaces' || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 30
+
+  cassandra3:
+    image: cassandra:4.1
+    container_name: ds340_cass3
+    cpus: 2
+    mem_limit: 3g
+    environment:
+      - CASSANDRA_CLUSTER_NAME=ds340
+      - CASSANDRA_SEEDS=cassandra1
+      - MAX_HEAP_SIZE=1G
+      - HEAP_NEWSIZE=256M
+    volumes:
+      - cass3_data:/var/lib/cassandra
+    depends_on:
+      cassandra2:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh -e 'describe keyspaces' || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 30
+
+  bench:
+    image: python:3.11-slim
+    container_name: ds340_bench
+    working_dir: /app
+    command: sleep infinity
+    volumes:
+      - ./:/app
+
+volumes:
+  cass1_data: {}
+  cass2_data: {}
+  cass3_data: {}
